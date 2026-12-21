@@ -1,0 +1,9 @@
+# Build output
+/wa-private
+
+# Session keys: never commit these
+.wa-private/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm

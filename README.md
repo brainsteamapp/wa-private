@@ -3,6 +3,14 @@
 A minimal WhatsApp terminal client built on [whatsmeow](https://github.com/tulir/whatsmeow).
 It connects only to WhatsApp's servers and sends as little as the protocol allows.
 
+## Install
+
+```bash
+go install github.com/brainsteamapp/wa-private@latest
+```
+
+This puts the `wa-private` binary in `$(go env GOPATH)/bin` (usually `~/go/bin`). Requires Go 1.26 or newer.
+
 ## Build & run
 
 ```bash

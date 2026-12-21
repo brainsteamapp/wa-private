@@ -1,4 +1,4 @@
-module wa-private
+module github.com/brainsteamapp/wa-private
 
 go 1.26.0
 
